@@ -66,3 +66,12 @@ Program `denetim_raporu.json` dosyasını Python dosyasının yanına yazar. Yen
 | `denetim_raporu.json` | Programın oluşturduğu UTF-8 denetim raporu |
 
 Teslim için Python dosyasındaki `ad_soyad` bölümünü kendi adın ve soyadınla değiştir. Dosyayı yeni adıyla çalıştır ve kılavuzda belirtilen iki dosyayı gönder. Bu dosyalar, yeniden adlandırdığın Python kaynak kodu ve son çalıştırmada üretilen `denetim_raporu.json` raporudur.
+
+## Teslim kontrol listesi
+
+*Kaynak: Capstone Proje Görev ve Değerlendirme Kılavuzu, sayfa 3.*
+
+- [x] **Program doğrudan ve hatasız çalışıyor.** Python 3.12 ile doğrulandı. Örnek çalıştırma 10 olay işledi ve 4 kritik olay gösterdi.
+- [x] **Rapor geçerli JSON ve Türkçe karakterleri koruyor.** Üretilen [denetim_raporu.json](./denetim_raporu.json) dosyası açılıp doğrulandı.
+- [x] **Geçersiz seviye için `LogFormatHatasi` yakalanıyor.** Bilerek verilen `TANIMSIZ_SEVIYE` reddedildi ve sonuç terminalde gösterildi.
+- [ ] **Python dosyası öğrencinin adı ve soyadıyla adlandırıldı.** Teslimden önce `capstone_ad_soyad.py` dosyasındaki `ad_soyad` bölümünü kendi adın ve soyadınla değiştir. `ornek_ham_olaylar.json` aynı klasördeyken programı yeni dosya adıyla tekrar çalıştır. Yeniden adlandırdığın `.py` dosyasını ve son çalıştırmanın ürettiği `denetim_raporu.json` dosyasını teslim et.

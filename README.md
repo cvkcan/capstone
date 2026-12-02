@@ -31,6 +31,19 @@ python3 capstone_ad_soyad.py
 
 Program `denetim_raporu.json` dosyasını Python dosyasının yanına yazar. Yeniden çalıştırınca rapor ve zaman damgaları güncellenir. Eksik alanlı veya geçersiz kayıtlar uyarıyla atlanır.
 
+## Proje isterleri
+
+| İster | Kodda karşılandığı yer | Çıktı |
+| --- | --- | --- |
+| Python 3.12+ ve PEP 695 ile veri modellerini tanımlamak | [`LogKaydi`](./capstone_ad_soyad.py#L13), [`RaporOzeti`](./capstone_ad_soyad.py#L14), [`DenetimRaporu`](./capstone_ad_soyad.py#L15) | Günlük kaydı, seviye dağılımı ve nihai rapor için üç tip tanımı. |
+| Kayıtları bir sınıf içinde tutmak ve eklerken doğrulamak | [`KurumsalDenetimAjani`](./capstone_ad_soyad.py#L24), [`log_ekle`](./capstone_ad_soyad.py#L33) | Ajanın korumalı `_loglar` listesinde zaman, seviye, servis ve mesaj alanlarını taşıyan geçerli kayıtlar. Geçersiz kayıtta `LogFormatHatasi`. |
+| Ham kayıtları JSON’dan güvenle yüklemek | [`json_dosyasindan_yukle`](./capstone_ad_soyad.py#L53) | Örnek dosyadan 8 kayıt yüklenir. Hatalı kayıtlar atlanır ve terminalde uyarı görünür. Eksik veya okunamayan dosyada 0 döner. |
+| Kritik olayları liste üreteciyle ayırmak | [`kritik_olaylari_filtrele`](./capstone_ad_soyad.py#L86) | `kritik_olaylar` listesinde 2 `ERROR` ve 2 `CRITICAL` kaydı. |
+| Her seviyedeki kayıtları saymak | [`seviye_dagilim_istatistigi`](./capstone_ad_soyad.py#L90) | Örnek rapordaki `seviye_dagilimi` alanında 4 `INFO`, 2 `WARNING`, 2 `ERROR` ve 2 `CRITICAL`. |
+| Terminalde çerçeveli özet göstermek | [`terminal_ozeti_yazdir`](./capstone_ad_soyad.py#L123) | Seviye dağılımını çubuklarla gösteren, 10 toplam olayı ve 4 kritik olayı belirten tablo. |
+| Denetim raporunu oluşturmak ve kaydetmek | [`denetim_raporu_olustur`](./capstone_ad_soyad.py#L97), [`diske_kaydet`](./capstone_ad_soyad.py#L107) | Rapor zamanı, ajan adı, toplam olay sayısı, seviye dağılımı ve kritik olayları içeren [denetim_raporu.json](./denetim_raporu.json). UTF-8 kodlanır ve dört boşlukla girintilenir. |
+| Normal akışı ve bilinçli hata senaryosunu göstermek | [`main`](./capstone_ad_soyad.py#L142), [`__main__`](./capstone_ad_soyad.py#L173) | 8 örnek kayda 2 yeni olay eklenir. `TANIMSIZ_SEVIYE` reddedilir ve `LogFormatHatasi` yakalandığı terminalde gösterilir. |
+
 ## Dosyalar ve teslim
 
 | Dosya | İşlev |

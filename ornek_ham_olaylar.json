@@ -1,0 +1,42 @@
+[
+    {
+        "servis": "Kimlik-Dogrulama-Servisi",
+        "seviye": "INFO",
+        "mesaj": "Kullanıcı 'admin' başarılı bir şekilde oturum açtı."
+    },
+    {
+        "servis": "Veritabani-Kumesi",
+        "seviye": "WARNING",
+        "mesaj": "Bağlantı havuzu kapasitesi %82 seviyesine ulaştı."
+    },
+    {
+        "servis": "Odeme-Gecidi-Servisi",
+        "seviye": "ERROR",
+        "mesaj": "POS ödeme terminali 504 Gateway Timeout (Ağ Geçidi Zaman Aşımı) hatası verdi."
+    },
+    {
+        "servis": "Bildirim-Gorevlisi",
+        "seviye": "INFO",
+        "mesaj": "350 adet SMS bildirimi başarıyla kuyruğa alındı ve iletildi."
+    },
+    {
+        "servis": "Veritabani-Kumesi",
+        "seviye": "CRITICAL",
+        "mesaj": "Salt Okunur Yedek Düğümde (Read-Replica 02) disk alanı tükendi! Servis durdu."
+    },
+    {
+        "servis": "Kimlik-Dogrulama-Servisi",
+        "seviye": "WARNING",
+        "mesaj": "IP: 194.27.12.8 üzerinden 5 başarısız parola denemesi (Kaba Kuvvet / Brute Force şüphesi)."
+    },
+    {
+        "servis": "Katalog-Servisi",
+        "seviye": "INFO",
+        "mesaj": "Ürün arama önbelleği (Cache) yenilendi (İşlem Süresi: 42 milisaniye)."
+    },
+    {
+        "servis": "Odeme-Gecidi-Servisi",
+        "seviye": "ERROR",
+        "mesaj": "İade işlemi sırasında veritabanı kilitlendi (Deadlock / Karşılıklı Kilitlenme tespit edildi)."
+    }
+]

@@ -1,0 +1,37 @@
+{
+    "rapor_zamani": "2026-12-02 19:52:13",
+    "ajan_adi": "Aegis-Denetim-Botu-V1",
+    "toplam_olay_sayisi": 10,
+    "seviye_dagilimi": {
+        "INFO": 4,
+        "WARNING": 2,
+        "ERROR": 2,
+        "CRITICAL": 2
+    },
+    "kritik_olaylar": [
+        {
+            "zaman": "2026-12-02 19:52:13",
+            "seviye": "ERROR",
+            "servis": "Odeme-Gecidi-Servisi",
+            "mesaj": "POS ödeme terminali 504 Gateway Timeout (Ağ Geçidi Zaman Aşımı) hatası verdi."
+        },
+        {
+            "zaman": "2026-12-02 19:52:13",
+            "seviye": "CRITICAL",
+            "servis": "Veritabani-Kumesi",
+            "mesaj": "Salt Okunur Yedek Düğümde (Read-Replica 02) disk alanı tükendi! Servis durdu."
+        },
+        {
+            "zaman": "2026-12-02 19:52:13",
+            "seviye": "ERROR",
+            "servis": "Odeme-Gecidi-Servisi",
+            "mesaj": "İade işlemi sırasında veritabanı kilitlendi (Deadlock / Karşılıklı Kilitlenme tespit edildi)."
+        },
+        {
+            "zaman": "2026-12-02 19:52:13",
+            "seviye": "CRITICAL",
+            "servis": "Odeme-Gecidi-Servisi",
+            "mesaj": "Banka provizyon sunucusu zaman aşımına uğradı!"
+        }
+    ]
+}

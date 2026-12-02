@@ -44,6 +44,19 @@ Program `denetim_raporu.json` dosyasını Python dosyasının yanına yazar. Yen
 | Denetim raporunu oluşturmak ve kaydetmek | [`denetim_raporu_olustur`](./capstone_ad_soyad.py#L97), [`diske_kaydet`](./capstone_ad_soyad.py#L107) | Rapor zamanı, ajan adı, toplam olay sayısı, seviye dağılımı ve kritik olayları içeren [denetim_raporu.json](./denetim_raporu.json). UTF-8 kodlanır ve dört boşlukla girintilenir. |
 | Normal akışı ve bilinçli hata senaryosunu göstermek | [`main`](./capstone_ad_soyad.py#L142), [`__main__`](./capstone_ad_soyad.py#L173) | 8 örnek kayda 2 yeni olay eklenir. `TANIMSIZ_SEVIYE` reddedilir ve `LogFormatHatasi` yakalandığı terminalde gösterilir. |
 
+## Değerlendirme ölçütleri
+
+*Kaynak: Capstone Proje Görev ve Değerlendirme Kılavuzu, sayfa 3.*
+
+| Ölçüt | Azami puan | Projede nasıl karşılanıyor? |
+| --- | ---: | --- |
+| Mimari Tasarım ve OOP | 30 | [`KurumsalDenetimAjani`](./capstone_ad_soyad.py#L24) kayıtları korumalı `_loglar` listesinde tutar. Yükleme, doğrulama, filtreleme, sayım ve raporlama ayrı metotlarda yürütülür. |
+| Tip Güvenliği ve Belirteçler | 20 | [`LogKaydi`](./capstone_ad_soyad.py#L13), [`RaporOzeti`](./capstone_ad_soyad.py#L14) ve [`DenetimRaporu`](./capstone_ad_soyad.py#L15) PEP 695 sözdizimiyle tanımlanır. Metot parametreleri ve dönüş değerleri tip belirteçleri taşır. |
+| Hata Yönetimi ve Dayanıklılık | 25 | [`LogFormatHatasi`](./capstone_ad_soyad.py#L20) geçersiz seviye, yanlış tür ve eksik alanlarda fırlatılır. [`json_dosyasindan_yukle`](./capstone_ad_soyad.py#L53) hatalı kayıtları uyarıyla atlar, eksik veya okunamayan dosyalarda 0 döndürür. |
+| Veri Saklama ve Analiz | 15 | Girdi `json.load()` ile okunur. [`kritik_olaylari_filtrele`](./capstone_ad_soyad.py#L86) yalnızca `ERROR` ve `CRITICAL` olaylarını liste üreteciyle seçer. [`diske_kaydet`](./capstone_ad_soyad.py#L107) raporu `json.dump()` ile UTF-8, `ensure_ascii=False` ve `indent=4` kullanarak yazar. |
+| Test Kapsamı ve Belgeleme | 10 | [`__main__`](./capstone_ad_soyad.py#L173) üzerinden başlayan senaryo örnek kayıtları yükler, iki yeni olay ekler ve bilerek verilen geçersiz seviyenin yakalandığını gösterir. Sınıf ve metotların açıklama metinleri (`docstring`) vardır. |
+| **Toplam** | **100** | **Geçme notu 70/100.** |
+
 ## Dosyalar ve teslim
 
 | Dosya | İşlev |
